@@ -27,7 +27,7 @@ $(function(){
     $("#dodaj").on("click",function(){
         let produkt = $("#produkt").val();
         let ilosc = $("#ilosc").val();
-        if(produkt.length < "" || ilosc.length < ""){
+        if(produkt.length == 0 || ilosc.length < ""){
             $("#komunikat").text("Podaj produkt i ilosc!");
         }
     });
